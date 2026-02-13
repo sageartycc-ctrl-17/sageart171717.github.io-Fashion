@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sage Fashion - ခေတ်မီ မြန်မာအထည်များ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pyidaungsu:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Pyidaungsu', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffaf5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #ff6f91, #ff4081);
+      color: white;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+    }
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.3rem;
+      opacity: 0.95;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 3rem 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+    }
+    .card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-bottom: 4px solid #ff6f91;
+    }
+    .card-content {
+      padding: 1.5rem;
+    }
+    .card h3 {
+      margin: 0.8rem 0;
+      font-size: 1.4rem;
+      color: #d81b60;
+    }
+    .card .price {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #e91e63;
+      margin: 0.5rem 0;
+    }
+    .card .size {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      background: #ff4081;
+      color: white;
+      padding: 0.9rem 2rem;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+      display: inline-block;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #d5006d;
+    }
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+      .products { gap: 1.5rem; padding: 2rem 1rem; }
+      .card img { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sage Fashion</h1>
+    <p>ခေတ်မီ + ရိုးရာ မြန်မာအထည်များ | အရည်အသွေး သက်သာ ဈေးနှုန်း</p>
+  </header>
+
+  <section class="products">
+
+    <div class="card">
+      <img src="https://i.etsystatic.com/21083236/r/il/2bad5e/5843544692/il_fullxfull.5843544692_aebe.jpg" alt="အနီရောင် လက်ရှည်ထိပ်">
+      <div class="card-content">
+        <h3>အနီရောင် ချည်ထည် လက်ရှည်ထိပ်</h3>
+        <div class="price">၃၈,၀၀၀ ကျပ်</div>
+        <div class="size">အရွယ်အစား: S, M, L, XL</div>
+        <a href="https://m.me/yourpage" class="btn" target="_blank">ဝယ်ချင်ပါတယ်</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ytimg.com/vi/F3-8q5r8PZU/maxresdefault.jpg" alt="ခေတ်မီ မြန်မာဝတ်စုံ">
+      <div class="card-content">
+        <h3>ခေတ်မီ မြန်မာ လက်ရှည်အင်္ကျီ + စကတ် အစုံ</h3>
+        <div class="price">၆၅,၀၀၀ ကျပ်</div>
+        <div class="size">အရောင်: အနီ, ပန်းရောင်, အပြာ</div>
+        <a href="https://m.me/yourpage" class="btn" target="_blank">ဝယ်ချင်ပါတယ်</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.etsystatic.com/21083236/r/il/5b398b/6983321846/il_fullxfull.6983321846_ii87.jpg" alt="ပန်းရောင် ချည်ထည်">
+      <div class="card-content">
+        <h3>ပန်းရောင် လက်တိုချည်ထည် လက်ရှည်ထိပ်</h3>
+        <div class="price">၄၂,၀၀၀ ကျပ်</div>
+        <div class="size">အရွယ်အစား: M, L</div>
+        <a href="https://m.me/yourpage" class="btn" target="_blank">ဝယ်ချင်ပါတယ်</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ytimg.com/vi/donJEwMJ3Ls/sddefault.jpg" alt="ပန်းရောင် မြန်မာစတိုင်">
+      <div class="card-content">
+        <h3>ပန်းရောင် ရိုးရာ-ခေတ်မီ အင်္ကျီ အစုံ</h3>
+        <div class="price">၅၅,၀၀၀ ကျပ်</div>
+        <div class="size">အရောင်: ပန်းရောင် အဓိက</div>
+        <a href="https://m.me/yourpage" class="btn" target="_blank">ဝယ်ချင်ပါတယ်</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Sage Fashion | ဆက်သွယ်ရန်: 09-XXXX-XXXXX | Messenger မှ မှာယူနိုင်ပါတယ်</p>
+  </footer>
+
+</body>
+</html>
